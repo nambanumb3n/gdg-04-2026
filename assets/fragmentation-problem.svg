@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300"
+     font-family="'Roboto','Segoe UI',sans-serif">
+
+  <!-- 2×2 grid: col1 x=10 w=256 cx=138 | col2 x=294 w=256 cx=422
+       row1 y=14 h=120 | row2 y=162 h=120 -->
+
+  <!-- ═ Card 1: Vendor Lock-in (red top) ═ -->
+  <rect x="10"  y="14" width="256" height="120" rx="8" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5"/>
+  <rect x="10"  y="14" width="256" height="5"   rx="4" fill="#EA4335"/>
+  <rect x="22"  y="30" width="34"  height="34"  rx="7" fill="#FCE8E6"/>
+  <text x="39"  y="53" font-size="18" fill="#EA4335" text-anchor="middle">🔒</text>
+  <text x="66"  y="44" font-size="11" fill="#202124" font-weight="700">Vendor Lock-in</text>
+  <text x="66"  y="58" font-size="8.5" fill="#5F6368">One IDE, one model —</text>
+  <text x="66"  y="70" font-size="8.5" fill="#5F6368">no escape route</text>
+  <rect x="18"  y="82" width="240" height="42" rx="6" fill="#FCE8E6"/>
+  <text x="138" y="98"  font-size="8.5" fill="#C5221F" text-anchor="middle" font-weight="600">Cursor forces their VS Code fork</text>
+  <text x="138" y="114" font-size="8"   fill="#C5221F" text-anchor="middle">Abandon your IDE or don't use it</text>
+
+  <!-- ═ Card 2: Subscription Fatigue (yellow top) ═ -->
+  <rect x="294" y="14" width="256" height="120" rx="8" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5"/>
+  <rect x="294" y="14" width="256" height="5"   rx="4" fill="#FBBC04"/>
+  <rect x="306" y="30" width="34"  height="34"  rx="7" fill="#FEF7E0"/>
+  <text x="323" y="53" font-size="18" fill="#F9AB00" text-anchor="middle">💸</text>
+  <text x="350" y="44" font-size="11" fill="#202124" font-weight="700">Subscription Fatigue</text>
+  <text x="350" y="58" font-size="8.5" fill="#5F6368">$20 + $15 + $39/mo =</text>
+  <text x="350" y="70" font-size="8.5" fill="#5F6368">runaway SaaS bloat</text>
+  <rect x="302" y="82" width="240" height="42" rx="6" fill="#FEF7E0"/>
+  <text x="422" y="98"  font-size="8.5" fill="#E37400" text-anchor="middle" font-weight="600">Copilot Pro+ = $39 / seat / mo</text>
+  <text x="422" y="114" font-size="8"   fill="#E37400" text-anchor="middle">$23,400 / yr for a 50-person team</text>
+
+  <!-- ═ Card 3: Privacy Nightmares (blue top) ═ -->
+  <rect x="10"  y="162" width="256" height="120" rx="8" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5"/>
+  <rect x="10"  y="162" width="256" height="5"   rx="4" fill="#4285F4"/>
+  <rect x="22"  y="178" width="34"  height="34"  rx="7" fill="#E8F0FE"/>
+  <text x="39"  y="201" font-size="18" fill="#4285F4" text-anchor="middle">🕵️</text>
+  <text x="66"  y="192" font-size="11" fill="#202124" font-weight="700">Privacy Nightmares</text>
+  <text x="66"  y="207" font-size="8.5" fill="#5F6368">Your code in closed-source</text>
+  <text x="66"  y="219" font-size="8.5" fill="#5F6368">black-box servers</text>
+  <rect x="18"  y="230" width="240" height="42" rx="6" fill="#E8F0FE"/>
+  <text x="138" y="246" font-size="8.5" fill="#1967D2" text-anchor="middle" font-weight="600">+23.7% security vulns in AI code</text>
+  <text x="138" y="262" font-size="8"   fill="#1967D2" text-anchor="middle">when teams lose toolchain control</text>
+
+  <!-- ═ Card 4: Inflexible Workflows (green top) ═ -->
+  <rect x="294" y="162" width="256" height="120" rx="8" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5"/>
+  <rect x="294" y="162" width="256" height="5"   rx="4" fill="#34A853"/>
+  <rect x="306" y="178" width="34"  height="34"  rx="7" fill="#E6F4EA"/>
+  <text x="323" y="201" font-size="18" fill="#34A853" text-anchor="middle">⛓️</text>
+  <text x="350" y="192" font-size="11" fill="#202124" font-weight="700">Inflexible Workflows</text>
+  <text x="350" y="207" font-size="8.5" fill="#5F6368">Agents that ignore your</text>
+  <text x="350" y="219" font-size="8.5" fill="#5F6368">terminal and existing IDE</text>
+  <rect x="302" y="230" width="240" height="42" rx="6" fill="#E6F4EA"/>
+  <text x="422" y="246" font-size="8.5" fill="#137333" text-anchor="middle" font-weight="600">No MCP, no custom tooling</text>
+  <text x="422" y="262" font-size="8"   fill="#137333" text-anchor="middle">No escape from their ecosystem</text>
+
+</svg>

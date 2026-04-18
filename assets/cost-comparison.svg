@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300"
+     font-family="'Roboto','Segoe UI',sans-serif">
+
+  <!-- Title -->
+  <text x="280" y="20" font-size="11" fill="#202124" text-anchor="middle"
+        font-weight="700">Annual Cost per Team Size (USD)</text>
+
+  <!-- ── Axes ── -->
+  <!-- Y axis -->
+  <line x1="80" y1="30" x2="80" y2="238" stroke="#DADCE0" stroke-width="1.5"/>
+  <!-- X axis -->
+  <line x1="80" y1="238" x2="540" y2="238" stroke="#DADCE0" stroke-width="1.5"/>
+
+  <!-- Y gridlines + labels  max=$24,000  scale: 1px=$1  height=200px → 1px=$120 -->
+  <!-- $0 -->
+  <line x1="80" y1="238" x2="540" y2="238" stroke="#F1F3F4" stroke-width="1"/>
+  <text x="72" y="242" font-size="8" fill="#5F6368" text-anchor="end">$0</text>
+  <!-- $6k -->
+  <line x1="80" y1="188" x2="540" y2="188" stroke="#F1F3F4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="72" y="192" font-size="8" fill="#5F6368" text-anchor="end">$6k</text>
+  <!-- $12k -->
+  <line x1="80" y1="138" x2="540" y2="138" stroke="#F1F3F4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="72" y="142" font-size="8" fill="#5F6368" text-anchor="end">$12k</text>
+  <!-- $18k -->
+  <line x1="80" y1="88" x2="540" y2="88" stroke="#F1F3F4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="72" y="92" font-size="8" fill="#5F6368" text-anchor="end">$18k</text>
+  <!-- $24k -->
+  <line x1="80" y1="38" x2="540" y2="38" stroke="#F1F3F4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="72" y="42" font-size="8" fill="#5F6368" text-anchor="end">$24k</text>
+
+  <!-- ── Legend ── -->
+  <rect x="86" y="270" width="14" height="10" rx="2" fill="#EA4335"/>
+  <text x="104" y="279" font-size="8.5" fill="#202124">Cursor Pro</text>
+  <rect x="174" y="270" width="14" height="10" rx="2" fill="#FBBC04"/>
+  <text x="192" y="279" font-size="8.5" fill="#202124">Copilot Pro+</text>
+  <rect x="278" y="270" width="14" height="10" rx="2" fill="#34A853"/>
+  <text x="296" y="279" font-size="8.5" fill="#202124">OpenCode ($0)</text>
+
+  <!-- ══ GROUP 1: 10 devs  ══
+       Cursor:  $2,880  → height= 2880/120 = 24px
+       Copilot: $4,680  → height= 4680/120 = 39px
+       OpenCode: $0     → height= 2px (floor marker)
+       group center x=170  bar w=28 gap=6  -->
+
+  <text x="170" y="254" font-size="9" fill="#5F6368" text-anchor="middle">10 devs</text>
+
+  <!-- Cursor bar -->
+  <rect x="120" y="214" width="28" height="24" rx="3" fill="#EA4335"/>
+  <text x="134" y="210" font-size="8" fill="#EA4335" text-anchor="middle">$2.9k</text>
+  <!-- Copilot bar -->
+  <rect x="154" y="199" width="28" height="39" rx="3" fill="#FBBC04"/>
+  <text x="168" y="195" font-size="8" fill="#E37400" text-anchor="middle">$4.7k</text>
+  <!-- OpenCode bar (floor line) -->
+  <rect x="188" y="236" width="28" height="2" rx="1" fill="#34A853"/>
+  <text x="202" y="232" font-size="8" fill="#34A853" text-anchor="middle" font-weight="700">$0</text>
+
+  <!-- ══ GROUP 2: 25 devs  ══
+       Cursor:  $6,000  → 50px
+       Copilot: $11,700 → 97.5px ≈ 98px
+       group center x=320  -->
+
+  <text x="320" y="254" font-size="9" fill="#5F6368" text-anchor="middle">25 devs</text>
+
+  <rect x="270" y="188" width="28" height="50" rx="3" fill="#EA4335"/>
+  <text x="284" y="184" font-size="8" fill="#EA4335" text-anchor="middle">$6.0k</text>
+
+  <rect x="304" y="140" width="28" height="98" rx="3" fill="#FBBC04"/>
+  <text x="318" y="136" font-size="8" fill="#E37400" text-anchor="middle">$11.7k</text>
+
+  <rect x="338" y="236" width="28" height="2" rx="1" fill="#34A853"/>
+  <text x="352" y="232" font-size="8" fill="#34A853" text-anchor="middle" font-weight="700">$0</text>
+
+  <!-- ══ GROUP 3: 50 devs  ══
+       Cursor:  $12,000 → 100px
+       Copilot: $23,400 → 195px (cap at 200 → use 195)
+       group center x=470  -->
+
+  <text x="470" y="254" font-size="9" fill="#5F6368" text-anchor="middle">50 devs</text>
+
+  <rect x="420" y="138" width="28" height="100" rx="3" fill="#EA4335"/>
+  <text x="434" y="134" font-size="8" fill="#EA4335" text-anchor="middle">$12.0k</text>
+
+  <rect x="454" y="43" width="28" height="195" rx="3" fill="#FBBC04"/>
+  <text x="468" y="39" font-size="8" fill="#E37400" text-anchor="middle">$23.4k</text>
+
+  <rect x="488" y="236" width="28" height="2" rx="1" fill="#34A853"/>
+  <text x="502" y="232" font-size="8" fill="#34A853" text-anchor="middle" font-weight="700">$0</text>
+
+</svg>

@@ -1,0 +1,24 @@
+# Marp build output
+*.html
+*.pdf
+*.pptx
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (if using Marp CLI locally)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment
+.env
+.env.local

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320"
+     font-family="'Roboto','Segoe UI',sans-serif">
+
+  <defs>
+    <marker id="arr-blue" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 0,8 4,0 8" fill="#4285F4"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 0,8 4,0 8" fill="#34A853"/>
+    </marker>
+  </defs>
+
+  <!-- ══════════════════════════════════════════════
+       LEFT HALF: LSP diagram   x=20..260
+  ══════════════════════════════════════════════ -->
+
+  <!-- Section label -->
+  <text x="140" y="18" font-size="10" fill="#4285F4" text-anchor="middle"
+        font-weight="700" letter-spacing="1.5">LANGUAGE SERVER PROTOCOL</text>
+
+  <!-- OpenCode Agent box  w=140 h=40  centered at x=140 → x=70 -->
+  <rect x="70" y="28" width="140" height="40" rx="8" fill="#4285F4"/>
+  <text x="140" y="44" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="700">OpenCode Agent</text>
+  <text x="140" y="59" font-size="9"  fill="#E8F0FE" text-anchor="middle">TypeScript runtime</text>
+
+  <!-- Arrow down to LSP Bridge -->
+  <line x1="140" y1="68" x2="140" y2="96"
+        stroke="#4285F4" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- LSP Bridge badge  w=100 h=20 centered at x=140 → x=90 -->
+  <rect x="90" y="86" width="100" height="22" rx="6" fill="#E8F0FE" stroke="#4285F4" stroke-width="1"/>
+  <text x="140" y="101" font-size="9" fill="#4285F4" text-anchor="middle" font-weight="600">LSP Bridge</text>
+
+  <!-- Arrows from bridge to servers  (fork at y=108) -->
+  <line x1="110" y1="108" x2="75"  y2="138"
+        stroke="#34A853" stroke-width="1.5" marker-end="url(#arr-green)"/>
+  <line x1="170" y1="108" x2="205" y2="138"
+        stroke="#34A853" stroke-width="1.5" marker-end="url(#arr-green)"/>
+
+  <!-- TypeScript server box  w=100 h=44  x=25 -->
+  <rect x="25" y="138" width="100" height="44" rx="6" fill="#34A853"/>
+  <text x="75" y="157" font-size="10" fill="#FFFFFF" text-anchor="middle" font-weight="600">TypeScript</text>
+  <text x="75" y="172" font-size="8.5" fill="#E6F4EA" text-anchor="middle">tsserver</text>
+
+  <!-- Python server box  w=100 h=44  x=155 -->
+  <rect x="155" y="138" width="100" height="44" rx="6" fill="#34A853"/>
+  <text x="205" y="157" font-size="10" fill="#FFFFFF" text-anchor="middle" font-weight="600">Python</text>
+  <text x="205" y="172" font-size="8.5" fill="#E6F4EA" text-anchor="middle">pylsp</text>
+
+  <!-- Auto-loaded badge  w=160 h=22  x=60 -->
+  <rect x="60" y="192" width="160" height="22" rx="11" fill="#E6F4EA" stroke="#34A853" stroke-width="1"/>
+  <text x="140" y="207" font-size="9" fill="#34A853" text-anchor="middle" font-weight="600">✓ Auto-loaded on startup</text>
+
+  <!-- Arrow up from codebase to agent (dashed) -->
+  <!-- Codebase box  w=140 h=40  x=70  y=232 -->
+  <rect x="70" y="232" width="140" height="40" rx="6" fill="#F1F3F4" stroke="#DADCE0" stroke-width="1.5"/>
+  <text x="140" y="248" font-size="10" fill="#202124" text-anchor="middle" font-weight="600">Your Codebase</text>
+  <text x="140" y="263" font-size="8.5" fill="#5F6368"  text-anchor="middle">symbols · types · refs</text>
+
+  <line x1="140" y1="232" x2="140" y2="222"
+        stroke="#4285F4" stroke-width="1.5" stroke-dasharray="4 3"
+        marker-end="url(#arr-blue)"/>
+
+  <!-- ── Divider ── -->
+  <line x1="280" y1="8" x2="280" y2="312" stroke="#DADCE0" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <!-- ══════════════════════════════════════════════
+       RIGHT HALF: Session persistence  x=290..540
+  ══════════════════════════════════════════════ -->
+
+  <text x="415" y="18" font-size="10" fill="#4285F4" text-anchor="middle"
+        font-weight="700" letter-spacing="1.5">SESSION PERSISTENCE</text>
+
+  <!-- Session A terminal  w=160 h=64  x=335 -->
+  <rect x="335" y="28" width="160" height="64" rx="8" fill="#1E1E2E"/>
+  <!-- title bar -->
+  <rect x="335" y="28" width="160" height="22" rx="8" fill="#2A2A3E"/>
+  <rect x="335" y="40"  width="160" height="10" fill="#2A2A3E"/>
+  <circle cx="350" cy="39" r="4.5" fill="#EA4335"/>
+  <circle cx="364" cy="39" r="4.5" fill="#FBBC04"/>
+  <circle cx="378" cy="39" r="4.5" fill="#34A853"/>
+  <text x="430" y="43" font-size="8" fill="#8B8FA8" text-anchor="middle">Session A</text>
+  <!-- terminal lines -->
+  <text x="345" y="62" font-size="8" fill="#A6E3A1">$ fix auth bug…</text>
+  <text x="345" y="76" font-size="7.5" fill="#6C7086">Agent: analyzing flow…</text>
+
+  <!-- "saved" arrow down -->
+  <line x1="415" y1="92" x2="415" y2="120"
+        stroke="#4285F4" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="434" y="110" font-size="8.5" fill="#5F6368">saved</text>
+
+  <!-- SQLite cylinder  body: rect + 2 ellipses -->
+  <rect x="355" y="130" width="120" height="34" fill="#4285F4"/>
+  <ellipse cx="415" cy="130" rx="60" ry="13" fill="#5E97F6"/>
+  <ellipse cx="415" cy="164" rx="60" ry="13" fill="#1967D2"/>
+  <text x="415" y="151" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="700">SQLite</text>
+  <text x="415" y="165" font-size="8"  fill="#E8F0FE" text-anchor="middle">sessions.db</text>
+
+  <!-- "resume" arrow down -->
+  <line x1="415" y1="177" x2="415" y2="205"
+        stroke="#34A853" stroke-width="2" marker-end="url(#arr-green)"/>
+  <text x="434" y="195" font-size="8.5" fill="#5F6368">resume</text>
+
+  <!-- Session A restored terminal  w=160 h=64  x=335 y=208 -->
+  <rect x="335" y="208" width="160" height="64" rx="8" fill="#1E1E2E"/>
+  <rect x="335" y="208" width="160" height="22" rx="8" fill="#2A2A3E"/>
+  <rect x="335" y="220"  width="160" height="10" fill="#2A2A3E"/>
+  <circle cx="350" cy="219" r="4.5" fill="#EA4335"/>
+  <circle cx="364" cy="219" r="4.5" fill="#FBBC04"/>
+  <circle cx="378" cy="219" r="4.5" fill="#34A853"/>
+  <text x="430" y="223" font-size="8" fill="#8B8FA8" text-anchor="middle">Session A ↩</text>
+  <text x="345" y="242" font-size="8"   fill="#A6E3A1">$ fix auth bug…</text>
+  <text x="345" y="256" font-size="7.5" fill="#34A853">Context restored ✓</text>
+
+  <!-- Badge -->
+  <rect x="305" y="280" width="220" height="22" rx="11" fill="#E6F4EA" stroke="#34A853" stroke-width="1"/>
+  <text x="415" y="295" font-size="9" fill="#34A853" text-anchor="middle" font-weight="600">✓ Resume any time, anywhere</text>
+
+</svg>

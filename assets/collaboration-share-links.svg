@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"
+     font-family="'Roboto','Segoe UI',sans-serif">
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 0,8 4,0 8" fill="#4285F4"/>
+    </marker>
+  </defs>
+
+  <text x="150" y="22" font-size="10" fill="#4285F4" text-anchor="middle"
+        font-weight="700" letter-spacing="1">SHARE LINKS</text>
+
+  <!-- Dev A terminal -->
+  <rect x="20" y="32" width="120" height="58" rx="7" fill="#1E1E2E"/>
+  <rect x="20" y="32" width="120" height="18" rx="7" fill="#2A2A3E"/>
+  <rect x="20" y="40"  width="120" height="10" fill="#2A2A3E"/>
+  <circle cx="32" cy="42" r="4" fill="#EA4335"/>
+  <circle cx="44" cy="42" r="4" fill="#FBBC04"/>
+  <circle cx="56" cy="42" r="4" fill="#34A853"/>
+  <text x="80" y="46" font-size="7.5" fill="#8B8FA8" text-anchor="middle">Dev A · session</text>
+  <text x="28" y="62" font-size="7.5" fill="#A6E3A1">$ debug auth flow</text>
+  <text x="28" y="74" font-size="7"   fill="#6C7086">Agent: found issue…</text>
+  <text x="28" y="84" font-size="7"   fill="#6C7086">Fixing line 142…</text>
+
+  <!-- Share button -->
+  <rect x="34" y="98" width="92" height="22" rx="11" fill="#4285F4"/>
+  <text x="80" y="113" font-size="9" fill="#FFFFFF" text-anchor="middle" font-weight="600">🔗 Share session</text>
+
+  <!-- Arrow down -->
+  <line x1="80" y1="120" x2="80" y2="144" stroke="#4285F4" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Share link pill -->
+  <rect x="14" y="146" width="252" height="20" rx="5" fill="#E8F0FE" stroke="#4285F4" stroke-width="1"/>
+  <text x="140" y="160" font-size="8" fill="#1967D2" text-anchor="middle">opencode.ai/s/abc123xyz</text>
+
+  <!-- Arrow right to Dev B -->
+  <line x1="168" y1="156" x2="188" y2="156" stroke="#4285F4" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Dev B terminal -->
+  <rect x="160" y="174" width="106" height="56" rx="7" fill="#1E1E2E"/>
+  <rect x="160" y="174" width="106" height="18" rx="7" fill="#2A2A3E"/>
+  <rect x="160" y="182"  width="106" height="10" fill="#2A2A3E"/>
+  <circle cx="172" cy="184" r="4" fill="#EA4335"/>
+  <circle cx="184" cy="184" r="4" fill="#FBBC04"/>
+  <circle cx="196" cy="184" r="4" fill="#34A853"/>
+  <text x="213" y="188" font-size="7.5" fill="#8B8FA8" text-anchor="middle">Dev B · reviewing</text>
+  <text x="168" y="204" font-size="7.5" fill="#A6E3A1">Full history loaded ✓</text>
+  <text x="168" y="215" font-size="7"   fill="#6C7086">No context lost</text>
+  <text x="168" y="224" font-size="7"   fill="#6C7086">Async review ready</text>
+
+  <!-- Badge -->
+  <rect x="14" y="242" width="252" height="20" rx="10" fill="#E6F4EA" stroke="#34A853" stroke-width="1"/>
+  <text x="140" y="256" font-size="8" fill="#137333" text-anchor="middle" font-weight="600">✓ Full session context shared instantly</text>
+
+</svg>

@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320"
+     font-family="'Roboto','Segoe UI',sans-serif">
+
+  <defs>
+    <marker id="arr-b" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <polygon points="0 0,7 3.5,0 7" fill="#4285F4"/>
+    </marker>
+    <marker id="arr-g" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <polygon points="0 0,7 3.5,0 7" fill="#34A853"/>
+    </marker>
+    <marker id="arr-r" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <polygon points="0 0,7 3.5,0 7" fill="#EA4335"/>
+    </marker>
+  </defs>
+
+  <!-- Column widths: 160px each, gap 20px
+       Col1: x=10  cx=90
+       Col2: x=200 cx=280
+       Col3: x=390 cx=470  -->
+
+  <!-- ══ DIVIDERS ══ -->
+  <line x1="190" y1="10" x2="190" y2="310" stroke="#DADCE0" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="380" y1="10" x2="380" y2="310" stroke="#DADCE0" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <!-- ══════════════════════════════
+       COL 1: PARALLEL AGENTS  cx=90
+  ══════════════════════════════ -->
+
+  <text x="90" y="18" font-size="9.5" fill="#4285F4" text-anchor="middle"
+        font-weight="700" letter-spacing="1">PARALLEL AGENTS</text>
+
+  <!-- Project box  w=140 h=34  x=20 y=26 -->
+  <rect x="20" y="26" width="140" height="34" rx="7" fill="#F1F3F4" stroke="#DADCE0" stroke-width="1.5"/>
+  <text x="90" y="40" font-size="10" fill="#202124" text-anchor="middle" font-weight="600">Your Project</text>
+  <text x="90" y="53" font-size="8"  fill="#5F6368"  text-anchor="middle">same repo</text>
+
+  <!-- Fork lines down to 3 agent boxes (box tops at y=94) -->
+  <line x1="52"  y1="60" x2="40"  y2="94" stroke="#4285F4" stroke-width="1.5" marker-end="url(#arr-b)"/>
+  <line x1="90"  y1="60" x2="90"  y2="94" stroke="#EA4335" stroke-width="1.5" marker-end="url(#arr-r)"/>
+  <line x1="128" y1="60" x2="140" y2="94" stroke="#34A853" stroke-width="1.5" marker-end="url(#arr-g)"/>
+
+  <!-- Agent 1 box  w=58 h=48  x=12 y=94 cx=41 -->
+  <rect x="12" y="94" width="58" height="48" rx="6" fill="#4285F4"/>
+  <text x="41" y="114" font-size="9"   fill="#FFFFFF" text-anchor="middle" font-weight="700">Agent 1</text>
+  <text x="41" y="127" font-size="7.5" fill="#E8F0FE" text-anchor="middle">fix auth</text>
+  <text x="41" y="137" font-size="7.5" fill="#E8F0FE" text-anchor="middle">bug</text>
+
+  <!-- Agent 2 box  w=58 h=48  x=61 y=94 cx=90 -->
+  <rect x="61" y="94" width="58" height="48" rx="6" fill="#EA4335"/>
+  <text x="90" y="114" font-size="9"   fill="#FFFFFF" text-anchor="middle" font-weight="700">Agent 2</text>
+  <text x="90" y="127" font-size="7.5" fill="#FCE8E6" text-anchor="middle">write</text>
+  <text x="90" y="137" font-size="7.5" fill="#FCE8E6" text-anchor="middle">unit tests</text>
+
+  <!-- Agent 3 box  w=58 h=48  x=110 y=94 cx=139 -->
+  <rect x="110" y="94" width="58" height="48" rx="6" fill="#34A853"/>
+  <text x="139" y="114" font-size="9"   fill="#FFFFFF" text-anchor="middle" font-weight="700">Agent 3</text>
+  <text x="139" y="127" font-size="7.5" fill="#E6F4EA" text-anchor="middle">refactor</text>
+  <text x="139" y="137" font-size="7.5" fill="#E6F4EA" text-anchor="middle">API layer</text>
+
+  <!-- "Running simultaneously" badge  w=158 h=20  x=11 y=150 -->
+  <rect x="11" y="150" width="158" height="20" rx="10" fill="#E8F0FE" stroke="#4285F4" stroke-width="1"/>
+  <text x="90" y="164" font-size="8.5" fill="#4285F4" text-anchor="middle" font-weight="600">⚡ Simultaneously</text>
+
+  <!-- Merge lines down to output box -->
+  <line x1="41"  y1="170" x2="68"  y2="196" stroke="#4285F4" stroke-width="1.5" marker-end="url(#arr-b)"/>
+  <line x1="90"  y1="170" x2="90"  y2="196" stroke="#EA4335" stroke-width="1.5" marker-end="url(#arr-r)"/>
+  <line x1="139" y1="170" x2="112" y2="196" stroke="#34A853" stroke-width="1.5" marker-end="url(#arr-g)"/>
+
+  <!-- Combined output box  w=140 h=36  x=20 y=198 -->
+  <rect x="20" y="198" width="140" height="36" rx="7" fill="#1E1E2E" stroke="#4285F4" stroke-width="1.5"/>
+  <text x="90" y="213" font-size="9.5" fill="#A6E3A1" text-anchor="middle" font-weight="600">Combined Output</text>
+  <text x="90" y="227" font-size="8"   fill="#6C7086"  text-anchor="middle">3× throughput</text>
+
+  <!-- ══════════════════════════════
+       COL 2: IMAGE INPUT  cx=280
+  ══════════════════════════════ -->
+
+  <text x="280" y="18" font-size="9.5" fill="#EA4335" text-anchor="middle"
+        font-weight="700" letter-spacing="1">IMAGE INPUT</text>
+
+  <!-- Wireframe mockup  w=156 h=86  x=202 y=26 -->
+  <rect x="202" y="26" width="156" height="86" rx="6" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5"/>
+  <!-- browser chrome -->
+  <rect x="202" y="26" width="156" height="20" rx="6" fill="#F1F3F4"/>
+  <rect x="202" y="36"  width="156" height="10" fill="#F1F3F4"/>
+  <circle cx="215" cy="36" r="4" fill="#EA4335"/>
+  <circle cx="227" cy="36" r="4" fill="#FBBC04"/>
+  <circle cx="239" cy="36" r="4" fill="#34A853"/>
+  <rect x="248" y="29" width="96" height="12" rx="4" fill="#FFFFFF" stroke="#DADCE0" stroke-width="0.5"/>
+  <text x="296" y="38" font-size="7" fill="#5F6368" text-anchor="middle">figma.com/wireframe</text>
+  <!-- wireframe blocks -->
+  <rect x="208" y="52" width="60" height="22" rx="4" fill="#E8F0FE" stroke="#4285F4" stroke-width="0.5"/>
+  <text x="238" y="65" font-size="7.5" fill="#4285F4" text-anchor="middle">Header / Nav</text>
+  <rect x="276" y="52" width="76" height="22" rx="4" fill="#F1F3F4" stroke="#DADCE0" stroke-width="0.5"/>
+  <text x="314" y="65" font-size="7.5" fill="#202124" text-anchor="middle">Hero Section</text>
+  <rect x="208" y="80" width="144" height="26" rx="4" fill="#F8F9FA" stroke="#DADCE0" stroke-width="0.5"/>
+  <text x="280" y="91"  font-size="7" fill="#5F6368" text-anchor="middle">Content Grid · 3 columns</text>
+  <text x="280" y="101" font-size="7" fill="#5F6368" text-anchor="middle">Cards with image placeholders</text>
+
+  <!-- Paste arrow -->
+  <line x1="280" y1="112" x2="280" y2="132"
+        stroke="#EA4335" stroke-width="2" marker-end="url(#arr-r)"/>
+  <text x="300" y="126" font-size="8" fill="#EA4335">paste →</text>
+
+  <!-- Chat bubble  w=156 h=44  x=202 y=134 -->
+  <rect x="202" y="134" width="156" height="44" rx="8" fill="#FCE8E6" stroke="#EA4335" stroke-width="1"/>
+  <text x="212" y="150" font-size="8.5" fill="#C5221F" font-weight="600">You → OpenCode:</text>
+  <text x="212" y="164" font-size="8"   fill="#202124">"Build this in React + Tailwind"</text>
+  <text x="212" y="174" font-size="7.5" fill="#5F6368">…from the wireframe above</text>
+
+  <!-- Output arrow -->
+  <line x1="280" y1="178" x2="280" y2="198"
+        stroke="#34A853" stroke-width="2" marker-end="url(#arr-g)"/>
+
+  <!-- Code output box  w=156 h=60  x=202 y=200 -->
+  <rect x="202" y="200" width="156" height="60" rx="6" fill="#1E1E2E"/>
+  <text x="210" y="218" font-size="8" fill="#89B4FA">import</text>
+  <text x="248" y="218" font-size="8" fill="#CDD6F4">React from 'react'</text>
+  <text x="210" y="232" font-size="8" fill="#A6E3A1">export const</text>
+  <text x="280" y="232" font-size="8" fill="#CDD6F4">Hero = () =&gt;</text>
+  <text x="210" y="246" font-size="8" fill="#F38BA8">  &lt;section</text>
+  <text x="258" y="246" font-size="8" fill="#89DCEB"> className="hero"</text>
+  <text x="210" y="258" font-size="7.5" fill="#6C7086">    …generated from image</text>
+
+  <!-- Badge  w=156 h=20  x=202 y=266 -->
+  <rect x="202" y="266" width="156" height="20" rx="10" fill="#E6F4EA" stroke="#34A853" stroke-width="1"/>
+  <text x="280" y="280" font-size="8.5" fill="#34A853" text-anchor="middle" font-weight="600">✓ Code from screenshot</text>
+
+  <!-- ══════════════════════════════
+       COL 3: MCP EXTENSIBILITY  cx=470
+  ══════════════════════════════ -->
+
+  <text x="470" y="18" font-size="9.5" fill="#34A853" text-anchor="middle"
+        font-weight="700" letter-spacing="1">MCP SERVERS</text>
+
+  <!-- opencode.json config box  w=160 h=68  x=390 y=26 -->
+  <rect x="390" y="26" width="160" height="68" rx="6" fill="#1E1E2E"/>
+  <!-- title bar -->
+  <rect x="390" y="26" width="160" height="18" rx="6" fill="#252526"/>
+  <rect x="390" y="34"  width="160" height="10" fill="#252526"/>
+  <text x="470" y="38" font-size="8" fill="#8B8FA8" text-anchor="middle">opencode.json</text>
+  <!-- json lines  — short enough to fit in 148px at font-size 8 -->
+  <text x="398" y="56" font-size="8" fill="#89B4FA">"mcpServers"</text>
+  <text x="476" y="56" font-size="8" fill="#CDD6F4">: {</text>
+  <text x="398" y="69" font-size="8" fill="#A6E3A1">  "github", "postgres",</text>
+  <text x="398" y="82" font-size="8" fill="#A6E3A1">  "slack", "custom"</text>
+
+  <!-- Down arrow to hub -->
+  <line x1="470" y1="94" x2="470" y2="116"
+        stroke="#34A853" stroke-width="2" marker-end="url(#arr-g)"/>
+
+  <!-- OpenCode hub pill  w=160 h=38  x=390 y=118 -->
+  <rect x="390" y="118" width="160" height="38" rx="19" fill="#4285F4"/>
+  <text x="470" y="133" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="700">OpenCode</text>
+  <text x="470" y="148" font-size="8"  fill="#E8F0FE" text-anchor="middle">Agent Hub</text>
+
+  <!-- Fan arrows down to plugin pills -->
+  <line x1="422" y1="156" x2="408" y2="176" stroke="#34A853" stroke-width="1.5" marker-end="url(#arr-g)"/>
+  <line x1="451" y1="156" x2="444" y2="176" stroke="#34A853" stroke-width="1.5" marker-end="url(#arr-g)"/>
+  <line x1="489" y1="156" x2="496" y2="176" stroke="#34A853" stroke-width="1.5" marker-end="url(#arr-g)"/>
+  <line x1="518" y1="156" x2="534" y2="176" stroke="#FBBC04" stroke-width="1.5" marker-end="url(#arr-g)"/>
+
+  <!-- Plugin pills row  y=178 h=24 -->
+  <!-- GitHub  w=66 x=394 cx=427 -->
+  <rect x="394" y="178" width="66" height="24" rx="12" fill="#34A853"/>
+  <text x="427" y="194" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="600">GitHub</text>
+
+  <!-- Postgres  w=66 x=466 cx=499 -->
+  <rect x="466" y="178" width="66" height="24" rx="12" fill="#34A853"/>
+  <text x="499" y="194" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="600">Postgres</text>
+
+  <!-- Slack — second row  x=394 -->
+  <rect x="394" y="208" width="60" height="24" rx="12" fill="#34A853"/>
+  <text x="424" y="224" font-size="8.5" fill="#FFFFFF" text-anchor="middle" font-weight="600">Slack</text>
+
+  <!-- +∞ custom  x=462 -->
+  <rect x="462" y="208" width="70" height="24" rx="12" fill="#FBBC04"/>
+  <text x="497" y="224" font-size="8.5" fill="#202124" text-anchor="middle" font-weight="700">+ custom</text>
+
+  <!-- Config badge  w=160 h=20  x=390 y=240 -->
+  <rect x="390" y="240" width="160" height="20" rx="10" fill="#E6F4EA" stroke="#34A853" stroke-width="1"/>
+  <text x="470" y="254" font-size="8.5" fill="#34A853" text-anchor="middle" font-weight="600">✓ Plug in via opencode.json</text>
+
+  <!-- Example workflow box  w=160 h=46  x=390 y=266 -->
+  <rect x="390" y="266" width="160" height="46" rx="6" fill="#F8F9FA" stroke="#DADCE0" stroke-width="1"/>
+  <text x="470" y="280" font-size="8.5" fill="#202124" text-anchor="middle" font-weight="600">Example:</text>
+  <text x="398" y="293" font-size="7.5" fill="#5F6368">"Query DB → open GitHub</text>
+  <text x="398" y="305" font-size="7.5" fill="#34A853" font-weight="600"> issue → post Slack msg"</text>
+
+</svg>

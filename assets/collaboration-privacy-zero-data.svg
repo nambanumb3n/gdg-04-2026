@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"
+     font-family="'Roboto','Segoe UI',sans-serif">
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 0,8 4,0 8" fill="#4285F4"/>
+    </marker>
+  </defs>
+
+  <text x="150" y="22" font-size="10" fill="#EA4335" text-anchor="middle"
+        font-weight="700" letter-spacing="1">ZERO DATA RETENTION</text>
+
+  <!-- Your Machine box -->
+  <rect x="20" y="32" width="130" height="50" rx="7" fill="#1E1E2E" stroke="#4285F4" stroke-width="1.5"/>
+  <text x="85" y="54" font-size="10" fill="#A6E3A1" text-anchor="middle" font-weight="700">Your Machine</text>
+  <text x="85" y="68" font-size="8"  fill="#6C7086" text-anchor="middle">code stays here</text>
+
+  <!-- Arrow right to LLM -->
+  <line x1="150" y1="57" x2="238" y2="57" stroke="#4285F4" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="194" y="50" font-size="8" fill="#4285F4" text-anchor="middle">direct API call</text>
+
+  <!-- LLM box -->
+  <rect x="242" y="32" width="36" height="50" rx="7" fill="#4285F4"/>
+  <text transform="rotate(-90,260,57)" x="260" y="57"
+        font-size="8" fill="#FFFFFF" text-anchor="middle" font-weight="700">LLM</text>
+
+  <!-- Crossed-out intermediary -->
+  <rect x="20" y="100" width="258" height="60" rx="8" fill="#FCE8E6" stroke="#EA4335" stroke-width="1.5"/>
+  <text x="149" y="122" font-size="10" fill="#C5221F" text-anchor="middle" font-weight="700">❌ No intermediary server</text>
+  <text x="149" y="138" font-size="8.5" fill="#C5221F" text-anchor="middle">OpenCode never stores your code</text>
+  <text x="149" y="152" font-size="8.5" fill="#C5221F" text-anchor="middle">or session context. Ever.</text>
+
+  <!-- Privacy checkmarks -->
+  <rect x="20" y="174" width="258" height="100" rx="8" fill="#F8F9FA" stroke="#DADCE0" stroke-width="1.5"/>
+  <text x="34" y="194" font-size="9" fill="#34A853" font-weight="700">✓</text>
+  <text x="48" y="194" font-size="8.5" fill="#202124">Direct API calls only</text>
+
+  <text x="34" y="214" font-size="9" fill="#34A853" font-weight="700">✓</text>
+  <text x="48" y="214" font-size="8.5" fill="#202124">No code stored. No context stored.</text>
+
+  <text x="34" y="234" font-size="9" fill="#34A853" font-weight="700">✓</text>
+  <text x="48" y="234" font-size="8.5" fill="#202124">100% open-source — audit every line</text>
+
+  <text x="34" y="254" font-size="9" fill="#34A853" font-weight="700">✓</text>
+  <text x="48" y="254" font-size="8.5" fill="#202124">Run fully offline via Ollama</text>
+
+</svg>

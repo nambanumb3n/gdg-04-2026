@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320"
+     font-family="'Roboto','Segoe UI',sans-serif">
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 0,8 4,0 8" fill="#4285F4"/>
+    </marker>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════
+       THREE SURFACE CARDS  (y=20..160)
+       Card width=148  gap=18  total=(3×148)+(2×18)=480
+       Start x = (560-480)/2 = 40
+       Card centers: 40+74=114 | 114+148+18=280 | 280+148+18=446
+  ════════════════════════════════════════════════ -->
+
+  <!-- ── TERMINAL CARD  x=40 w=148 ── -->
+  <rect x="40" y="20" width="148" height="130" rx="8"
+        fill="#1E1E2E" stroke="#DADCE0" stroke-width="1.5"/>
+  <!-- title bar -->
+  <rect x="40" y="20" width="148" height="24" rx="8" fill="#2A2A3E"/>
+  <rect x="40" y="32"  width="148" height="12" fill="#2A2A3E"/>
+  <!-- traffic lights -->
+  <circle cx="57"  cy="32" r="5" fill="#EA4335"/>
+  <circle cx="73"  cy="32" r="5" fill="#FBBC04"/>
+  <circle cx="89"  cy="32" r="5" fill="#34A853"/>
+  <text x="114" y="36" font-size="9" fill="#8B8FA8" text-anchor="middle">terminal</text>
+  <!-- content -->
+  <text x="55"  y="62" font-size="9"   fill="#34A853">$</text>
+  <text x="65"  y="62" font-size="9"   fill="#A6E3A1">opencode</text>
+  <text x="55"  y="78" font-size="8"   fill="#8B8FA8">  Initializing…</text>
+  <text x="55"  y="92" font-size="8"   fill="#8B8FA8">  LSP: typescript ✓</text>
+  <text x="55" y="106" font-size="8"   fill="#8B8FA8">  LSP: python    ✓</text>
+  <text x="55" y="120" font-size="9"   fill="#34A853">▊</text>
+  <!-- label below card -->
+  <text x="114" y="165" font-size="12" fill="#4285F4" text-anchor="middle" font-weight="700">Terminal</text>
+  <text x="114" y="181" font-size="9"  fill="#5F6368" text-anchor="middle">TUI · Vim keybindings</text>
+
+  <!-- ── DESKTOP APP CARD  x=206 w=148 ── -->
+  <rect x="206" y="20" width="148" height="130" rx="8"
+        fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5"/>
+  <!-- title bar -->
+  <rect x="206" y="20" width="148" height="24" rx="8" fill="#F1F3F4"/>
+  <rect x="206" y="32" width="148" height="12"       fill="#F1F3F4"/>
+  <circle cx="222" cy="32" r="5" fill="#EA4335"/>
+  <circle cx="238" cy="32" r="5" fill="#FBBC04"/>
+  <circle cx="254" cy="32" r="5" fill="#34A853"/>
+  <text x="296" y="36" font-size="9" fill="#5F6368" text-anchor="middle">OpenCode</text>
+  <!-- sidebar -->
+  <rect x="206" y="44" width="34" height="106" fill="#F8F9FA" stroke="#DADCE0" stroke-width="0.5"/>
+  <rect x="210" y="52" width="26" height="8" rx="3" fill="#E8F0FE"/>
+  <rect x="210" y="64" width="26" height="8" rx="3" fill="#E8F0FE" opacity="0.55"/>
+  <rect x="210" y="76" width="26" height="8" rx="3" fill="#E8F0FE" opacity="0.3"/>
+  <!-- chat area -->
+  <rect x="245" y="48" width="102" height="22" rx="5" fill="#E8F0FE"/>
+  <text x="253" y="63" font-size="7" fill="#4285F4">How do I fix this bug?</text>
+  <rect x="245" y="76" width="96" height="38" rx="5" fill="#F1F3F4"/>
+  <text x="253" y="90"  font-size="7" fill="#5F6368">I'll analyze the code.</text>
+  <text x="253" y="102" font-size="7" fill="#5F6368">Line 42 has a null</text>
+  <text x="253" y="114" font-size="7" fill="#5F6368">reference issue…</text>
+  <!-- label -->
+  <text x="280" y="165" font-size="12" fill="#4285F4" text-anchor="middle" font-weight="700">Desktop App</text>
+  <text x="280" y="181" font-size="9"  fill="#5F6368" text-anchor="middle">macOS · Windows · Linux</text>
+
+  <!-- ── ANY IDE CARD  x=372 w=148 ── -->
+  <rect x="372" y="20" width="148" height="130" rx="8"
+        fill="#1E1E2E" stroke="#DADCE0" stroke-width="1.5"/>
+  <!-- title bar -->
+  <rect x="372" y="20" width="148" height="24" rx="8" fill="#252526"/>
+  <rect x="372" y="32" width="148" height="12"       fill="#252526"/>
+  <!-- tabs -->
+  <rect x="372" y="32" width="52" height="12" fill="#1E1E2E"/>
+  <text x="391" y="41" font-size="7.5" fill="#CDD6F4">index.ts</text>
+  <text x="432" y="41" font-size="7.5" fill="#6C7086">utils.py</text>
+  <!-- editor lines -->
+  <text x="382" y="58"  font-size="7.5" fill="#6C7086">1</text>
+  <text x="393" y="58"  font-size="7.5" fill="#89B4FA">import</text>
+  <text x="426" y="58"  font-size="7.5" fill="#CDD6F4">{ Agent }</text>
+  <text x="382" y="72"  font-size="7.5" fill="#6C7086">2</text>
+  <text x="393" y="72"  font-size="7.5" fill="#6C7086">// ✦ OpenCode</text>
+  <text x="382" y="86"  font-size="7.5" fill="#6C7086">3</text>
+  <text x="393" y="86"  font-size="7.5" fill="#A6E3A1">const</text>
+  <text x="419" y="86"  font-size="7.5" fill="#CDD6F4">agent =</text>
+  <text x="382" y="100" font-size="7.5" fill="#6C7086">4</text>
+  <text x="393" y="100" font-size="7.5" fill="#F38BA8">  new</text>
+  <text x="413" y="100" font-size="7.5" fill="#89DCEB">Agent()</text>
+  <!-- inline suggestion -->
+  <rect x="380" y="107" width="132" height="14" rx="3" fill="#313244" opacity="0.9"/>
+  <text x="386" y="118" font-size="7" fill="#89B4FA">⚡ Suggestion: add error handler</text>
+  <!-- label -->
+  <text x="446" y="165" font-size="12" fill="#4285F4" text-anchor="middle" font-weight="700">Any IDE</text>
+  <text x="446" y="181" font-size="9"  fill="#5F6368" text-anchor="middle">VS Code · JetBrains · Neovim</text>
+
+  <!-- ═══════════════════════════════════════════════
+       OPENCODE HUB  + connecting lines  (y≈200..260)
+  ════════════════════════════════════════════════ -->
+
+  <!-- lines from each card bottom to hub -->
+  <line x1="114" y1="150" x2="230" y2="234" stroke="#4285F4" stroke-width="1.5"
+        stroke-dasharray="5 3" marker-end="url(#arr)"/>
+  <line x1="280" y1="150" x2="280" y2="220" stroke="#4285F4" stroke-width="1.5"
+        stroke-dasharray="5 3" marker-end="url(#arr)"/>
+  <line x1="446" y1="150" x2="330" y2="234" stroke="#4285F4" stroke-width="1.5"
+        stroke-dasharray="5 3" marker-end="url(#arr)"/>
+
+  <!-- hub pill -->
+  <rect x="196" y="222" width="168" height="52" rx="26" fill="#4285F4"/>
+  <text x="280" y="244" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="700">OpenCode</text>
+  <text x="280" y="261" font-size="9"  fill="#E8F0FE" text-anchor="middle">MIT · Open Source · TypeScript</text>
+
+</svg>

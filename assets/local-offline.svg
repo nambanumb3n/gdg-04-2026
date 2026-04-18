@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300"
+     font-family="'Roboto','Segoe UI',sans-serif">
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 0,8 4,0 8" fill="#4285F4"/>
+    </marker>
+    <marker id="arr-g" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 0,8 4,0 8" fill="#34A853"/>
+    </marker>
+  </defs>
+
+  <!-- ══ CENTER HUB: OpenCode  cx=280 cy=148 ══ -->
+  <rect x="196" y="114" width="168" height="68" rx="34" fill="#4285F4"/>
+  <text x="280" y="144" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="700">OpenCode</text>
+  <text x="280" y="161" font-size="8.5" fill="#E8F0FE" text-anchor="middle">75+ providers · hot-swap</text>
+  <text x="280" y="174" font-size="8"   fill="#E8F0FE" text-anchor="middle">switch mid-session</text>
+
+  <!-- ══ LEFT: Ollama local  ══ -->
+  <rect x="16" y="114" width="152" height="68" rx="8" fill="#1E1E2E" stroke="#34A853" stroke-width="2"/>
+  <text x="92" y="139" font-size="11" fill="#A6E3A1" text-anchor="middle" font-weight="700">Ollama</text>
+  <text x="92" y="154" font-size="8.5" fill="#6C7086" text-anchor="middle">Fully local · air-gapped</text>
+  <text x="92" y="166" font-size="8.5" fill="#34A853" text-anchor="middle">zero data leakage</text>
+  <text x="92" y="178" font-size="8"   fill="#6C7086" text-anchor="middle">Llama 3 · Mistral · Phi</text>
+  <!-- badge -->
+  <rect x="28" y="190" width="128" height="18" rx="9" fill="#E6F4EA" stroke="#34A853" stroke-width="1"/>
+  <text x="92" y="203" font-size="8" fill="#137333" text-anchor="middle" font-weight="600">✓ 100% offline capable</text>
+  <!-- arrow right -->
+  <line x1="168" y1="148" x2="194" y2="148" stroke="#34A853" stroke-width="2" marker-end="url(#arr-g)"/>
+
+  <!-- ══ RIGHT: Cloud providers  ══ -->
+  <!-- models.dev badge -->
+  <rect x="392" y="20" width="152" height="24" rx="6" fill="#E8F0FE" stroke="#4285F4" stroke-width="1"/>
+  <text x="468" y="36" font-size="8.5" fill="#4285F4" text-anchor="middle" font-weight="600">via models.dev</text>
+
+  <!-- Provider pills stacked -->
+  <rect x="392" y="52" width="152" height="24" rx="5" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+  <rect x="392" y="52" width="5"   height="24" rx="2" fill="#10A37F"/>
+  <text x="406" y="68" font-size="9" fill="#202124" font-weight="600">OpenAI</text>
+  <text x="460" y="68" font-size="8" fill="#5F6368">GPT-4o · o1</text>
+
+  <rect x="392" y="82" width="152" height="24" rx="5" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+  <rect x="392" y="82" width="5"   height="24" rx="2" fill="#D97706"/>
+  <text x="406" y="98" font-size="9" fill="#202124" font-weight="600">Anthropic</text>
+  <text x="460" y="98" font-size="8" fill="#5F6368">Claude 3.5</text>
+
+  <rect x="392" y="112" width="152" height="24" rx="5" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+  <rect x="392" y="112" width="5"   height="24" rx="2" fill="#4285F4"/>
+  <text x="406" y="128" font-size="9" fill="#202124" font-weight="600">Gemini</text>
+  <text x="460" y="128" font-size="8" fill="#5F6368">1.5 Pro · Flash</text>
+
+  <rect x="392" y="142" width="152" height="24" rx="5" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+  <rect x="392" y="142" width="5"   height="24" rx="2" fill="#6E40C9"/>
+  <text x="406" y="158" font-size="9" fill="#202124" font-weight="600">Mistral</text>
+  <text x="460" y="158" font-size="8" fill="#5F6368">Large · Codestral</text>
+
+  <rect x="392" y="172" width="152" height="24" rx="5" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+  <rect x="392" y="172" width="5"   height="24" rx="2" fill="#EA4335"/>
+  <text x="406" y="188" font-size="9" fill="#202124" font-weight="600">DeepSeek</text>
+  <text x="460" y="188" font-size="8" fill="#5F6368">V3 · Coder</text>
+
+  <rect x="392" y="202" width="152" height="24" rx="5" fill="#F1F3F4" stroke="#DADCE0" stroke-width="1"/>
+  <text x="468" y="218" font-size="9" fill="#5F6368" text-anchor="middle" font-weight="600">+ 70 more providers</text>
+
+  <!-- arrow left from providers to hub -->
+  <line x1="392" y1="148" x2="366" y2="148" stroke="#4285F4" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- ══ BOTTOM: Hot-swap callout ══ -->
+  <rect x="80" y="236" width="400" height="48" rx="8" fill="#F8F9FA" stroke="#DADCE0" stroke-width="1.5"/>
+  <text x="280" y="256" font-size="10" fill="#202124" text-anchor="middle" font-weight="700">🔄 Hot-swap mid-session — zero reconfiguration</text>
+  <text x="280" y="273" font-size="8.5" fill="#5F6368" text-anchor="middle">Claude today · Gemini tomorrow · local Llama next week</text>
+
+</svg>
